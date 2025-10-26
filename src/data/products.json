@@ -1,0 +1,75 @@
+{
+  "super": [
+    { "id": 1, "name": "Carne vacuna", "price": 1200, "img": "/image/super/carne_vacuna.jpg" },
+    { "id": 2, "name": "Pollo fresco", "price": 800, "img": "/image/super/pollo_fresco.jpg" },
+    { "id": 3, "name": "Cerdo", "price": 1100, "img": "/image/super/cerdo.jpg" },
+    { "id": 4, "name": "Lechuga", "price": 150, "img": "/image/super/lechuga.jpg" },
+    { "id": 5, "name": "Tomate", "price": 200, "img": "/image/super/tomate.webp" },
+    { "id": 6, "name": "Cebolla", "price": 100, "img": "/image/super/cebolla.jpg" },
+    { "id": 7, "name": "Aceite de oliva", "price": 500, "img": "/image/super/aceite_oliva.jpeg" },
+    { "id": 8, "name": "Arroz", "price": 300, "img": "/image/super/arroz.jpg" },
+    { "id": 9, "name": "Fideos", "price": 250, "img": "/image/super/fideos.webp" },
+    { "id": 10, "name": "Leche", "price": 180, "img": "/image/super/leche.webp" },
+    { "id": 11, "name": "Huevos", "price": 220, "img": "/image/super/huevos.jpg" },
+    { "id": 12, "name": "Queso", "price": 400, "img": "/image/super/queso.png" },
+    { "id": 13, "name": "Yogur", "price": 200, "img": "/image/super/yogurt.jpg" },
+    { "id": 14, "name": "Pan", "price": 150, "img": "/image/super/pan.jpg" },
+    { "id": 15, "name": "Harina", "price": 180, "img": "/image/super/harina.jpg" },
+    { "id": 16, "name": "Azúcar", "price": 200, "img": "/image/super/azucar.jpg" },
+    { "id": 17, "name": "Sal", "price": 100, "img": "/imagessuper/sal.webp" },
+    { "id": 18, "name": "Aceite", "price": 350, "img": "/image/super/aceite.webp" },
+    { "id": 19, "name": "Lentejas", "price": 220, "img": "/image/super/lentejas.webp" },
+    { "id": 20, "name": "Polenta", "price": 200, "img": "/image/super/polenta.jpg" }
+  ],
+  "helados": [
+    { "id": 101, "name": "Helado de chocolate", "price": 300, "img": "/image/helados/chocolate.avif" },
+    { "id": 102, "name": "Helado de vainilla", "price": 280, "img": "/image/helados/vainilla.jpg" },
+    { "id": 103, "name": "Helado de fresa", "price": 290, "img": "/image/helados/fresa.jpg" },
+    { "id": 104, "name": "Helado de menta", "price": 300, "img": "/image/helados/menta.jpg" },
+    { "id": 105, "name": "Helado de dulce de leche", "price": 320, "img": "/image/helados/dulce_leche.jpg" },
+    { "id": 106, "name": "Helado de limón", "price": 280, "img": "/image/helados/limon.jpg" },
+    { "id": 107, "name": "Helado de coco", "price": 300, "img": "/image/helados/coco.jpg" },
+    { "id": 108, "name": "Helado de frambuesa", "price": 310, "img": "/image/helados/frambuesa.jpg" },
+    { "id": 109, "name": "Helado de banana", "price": 290, "img": "/image/helados/banana.jpg" },
+    { "id": 110, "name": "Helado de café", "price": 320, "img": "/image/helados/cafe.jpg" },
+    { "id": 111, "name": "Helado de chocolate blanco", "price": 310, "img": "/image/helados/chocolate_blanco.jpg" },
+    { "id": 112, "name": "Helado de cookies", "price": 320, "img": "/image/helados/cookies.jpg" },
+    { "id": 113, "name": "Helado de caramelo", "price": 330, "img": "/image/helados/caramelo.jpg" },
+    { "id": 114, "name": "Helado de crema americana", "price": 310, "img": "/image/helados/crema_americana.jpg" },
+    { "id": 115, "name": "Helado menta chip", "price": 300, "img": "/image/helados/menta_chip.jpeg" },
+    { "id": 116, "name": "Helado frutos rojos", "price": 320, "img": "/image/helados/frutos_rojos.webp" },
+    { "id": 117, "name": "Helado de durazno", "price": 290, "img": "/image/helados/durazno.jpg" },
+    { "id": 118, "name": "Helado de maní", "price": 300, "img": "/image/helados/mani.jpg" },
+    { "id": 119, "name": "Helado tiramisú", "price": 330, "img": "/image/helados/tiramisu.jpg" },
+    { "id": 120, "name": "Helado frutas tropicales", "price": 310, "img": "/image/helados/frutas_tropicales.jpg" }
+  ],
+  "comidas": [
+    { "id": 201, "name": "Pizza", "price": 450, "img": "/image/comidas/pizza.jpg" },
+    { "id": 202, "name": "Hamburguesa", "price": 350, "img": "/image/comidas/hamburguesa.jpg" },
+    { "id": 203, "name": "Sushi", "price": 500, "img": "/image/comidas/sushi.webp" },
+    { "id": 204, "name": "Tacos", "price": 400, "img": "/image/comidas/tacos.webp" },
+    { "id": 205, "name": "Pasta", "price": 300, "img": "/image/comidas/pasta.jpg" },
+    { "id": 206, "name": "Ensalada", "price": 250, "img": "/image/comidas/ensalada.jpg" },
+    { "id": 207, "name": "Pollo al horno", "price": 450, "img": "/image/comidas/pollo_horno.webp" },
+    { "id": 208, "name": "Lasaña", "price": 400, "img": "/image/comidas/lasana.jpg" },
+    { "id": 209, "name": "Empanadas", "price": 300, "img": "/image/comidas/empanadas.webp" },
+    { "id": 210, "name": "Bife", "price": 500, "img": "/image/comidas/bife.jpg" },
+    { "id": 211, "name": "Pizza vegetariana", "price": 450, "img": "/image/comidas/pizza_veg.jpg" },
+    { "id": 212, "name": "Wrap de pollo", "price": 350, "img": "/image/comidas/wrap_pollo.jpg" },
+    { "id": 213, "name": "Gnocchi", "price": 300, "img": "/image/comidas/gnocchi.jpg" },
+    { "id": 214, "name": "Croquetas", "price": 250, "img": "/image/comidas/croquetas.jpg" },
+    { "id": 215, "name": "Quesadillas", "price": 300, "img": "/image/comidas/quesadillas.avif" },
+    { "id": 216, "name": "Ceviche", "price": 500, "img": "/image/comidas/ceviche.avif" },
+    { "id": 217, "name": "Falafel", "price": 350, "img": "/image/comidas/falafel.jpg" },
+    { "id": 218, "name": "Polenta frita", "price": 250, "img": "/image/comidas/polenta_frita.avif" },
+    { "id": 219, "name": "Sopa de verduras", "price": 200, "img": "/image/comidas/sopa_verduras.webp" },
+    { "id": 220, "name": "Arepas", "price": 300, "img": "/image/comidas/arepas.jpg" }
+  ]
+}
+
+
+
+ 
+
+
+
